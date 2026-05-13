@@ -1,0 +1,74 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "智慧助手"
+      }
+    },
+    {
+      "path": "pages/accounting/index",
+      "style": {
+        "navigationBarTitleText": "智慧记账"
+      }
+    },
+    {
+      "path": "pages/accounting/book-list",
+      "style": {
+        "navigationBarTitleText": "我的账本"
+      }
+    },
+    {
+      "path": "pages/accounting/add-record",
+      "style": {
+        "navigationBarTitleText": "记一笔"
+      }
+    },
+    {
+      "path": "pages/collector/index",
+      "style": {
+        "navigationBarTitleText": "智慧采集"
+      }
+    },
+    {
+      "path": "pages/collector/task-detail",
+      "style": {
+        "navigationBarTitleText": "任务详情"
+      }
+    },
+    {
+      "path": "pages/ai/chat",
+      "style": {
+        "navigationBarTitleText": "AI助手"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#4A90D9",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/accounting/index",
+        "text": "记账"
+      },
+      {
+        "pagePath": "pages/collector/index",
+        "text": "采集"
+      },
+      {
+        "pagePath": "pages/ai/chat",
+        "text": "AI助手"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "智慧助手",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f5f5"
+  }
+}
